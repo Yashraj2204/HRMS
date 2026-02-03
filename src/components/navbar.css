@@ -1,0 +1,15 @@
+.navbar {
+background: #1e293b;
+padding: 10px;
+}
+.navbar button {
+color: white;
+background: transparent;
+border: none;
+margin-right: 10px;
+cursor: pointer;
+}
+.logout {
+float: right;
+color: red;
+}
